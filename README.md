@@ -113,9 +113,3 @@ Fitur admin:
 - Hapus room atau pesan tertentu
 - Audit log semua aksi admin
 
----
-
-## ⚠️ Catatan
-
-- File `.env` dan `serviceAccountKey.json` **tidak ikut di-push** ke GitHub demi keamanan
-- Gunakan `.env.example` sebagai template untuk setup di lokal
