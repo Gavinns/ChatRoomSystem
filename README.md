@@ -9,21 +9,21 @@
 
 ---
 
-## ✨ Fitur
+## Fitur
 
-- 🔐 **Autentikasi** — Register & login dengan password ter-hash (SHA-256)
-- 🏠 **Room System** — Buat room baru atau masuk ke room dengan kode unik
-- 💬 **Real-time Chat** — Pesan terkirim secara instan menggunakan Socket.io
-- 📎 **Kirim File** — Support pengiriman gambar dan file dalam chat
-- 📍 **Bagikan Lokasi** — Kirim lokasi langsung dari browser
-- 🟢 **Status Online** — Lihat siapa saja yang sedang aktif di room
-- ⌨️ **Typing Indicator** — Notifikasi saat pengguna sedang mengetik
-- 🗑️ **Hapus Pesan** — Hapus pesan milik sendiri
-- 🛡️ **Admin Panel** — Dashboard untuk kelola user, room, dan pesan
+-  **Autentikasi** — Register & login dengan password ter-hash (SHA-256)
+-  **Room System** — Buat room baru atau masuk ke room dengan kode unik
+-  **Real-time Chat** — Pesan terkirim secara instan menggunakan Socket.io
+-  **Kirim File** — Support pengiriman gambar dan file dalam chat
+-  **Bagikan Lokasi** — Kirim lokasi langsung dari browser
+-  **Status Online** — Lihat siapa saja yang sedang aktif di room
+-  **Typing Indicator** — Notifikasi saat pengguna sedang mengetik
+-  **Hapus Pesan** — Hapus pesan milik sendiri
+-  **Admin Panel** — Dashboard untuk kelola user, room, dan pesan
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer        | Teknologi             |
 | ------------ | --------------------- |
@@ -35,7 +35,7 @@
 
 ---
 
-## 🚀 Cara Menjalankan Lokal
+## Cara Menjalankan Lokal
 
 ### 1. Clone repo ini
 
@@ -97,7 +97,7 @@ ifoe-chat/
 
 ---
 
-## 🛡️ Admin Panel
+## Admin Panel
 
 Akses admin panel di `/admin.html`. Untuk membuat akun admin, jalankan:
 
